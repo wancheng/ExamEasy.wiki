@@ -16,4 +16,4 @@
 - 包含 实验考核 + 理论考试 + 实验操作，考察学生实际实验能力与理论结合能力。
 - 最终从中选出约 4 名学生代表英国参加国际化学奥林匹克（IChO）
 
-[ExamEasy](https://www.exam-easy.com)收录最近十年真题和分类标注。
+[ExamEasy](https://www.exam-easy.com)收录最近十年初试真题和分类标注。
